@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T14:25:59.851Z",
+  "updatedAt": "2026-12-14T15:38:05.141Z",
   "username": "Alice699",
   "name": "Robbian Saputra Gumay",
   "location": "South Sumatera, Indonesia",
   "statistics": {
-    "publicRepositories": 28,
+    "publicRepositories": 30,
     "stars": 3,
     "followers": 4,
     "following": 10,
@@ -13,9 +13,18 @@
   "languages": [
     "TypeScript",
     "Python",
-    "Shell"
+    "Shell",
+    "JavaScript"
   ],
   "recentRepositories": [
+    {
+      "name": "BidSeal",
+      "fullName": "Alice699/BidSeal",
+      "url": "https://github.com/Alice699/BidSeal",
+      "language": "JavaScript",
+      "description": "",
+      "pushedAt": "2026-12-14T12:30:25Z"
+    },
     {
       "name": "mergepay-demo",
       "fullName": "Alice699/mergepay-demo",
@@ -31,14 +40,6 @@
       "language": "TypeScript",
       "description": "",
       "pushedAt": "2026-10-14T05:50:46Z"
-    },
-    {
-      "name": "mergepay",
-      "fullName": "Alice699/mergepay",
-      "url": "https://github.com/Alice699/mergepay",
-      "language": "TypeScript",
-      "description": "Onchain bounties for GitHub pull requests, powered by Rialo. Verify contributors, escrow RLO, and settle payouts or refunds automatically through REX.",
-      "pushedAt": "2026-10-07T07:56:34Z"
     }
   ]
 }
