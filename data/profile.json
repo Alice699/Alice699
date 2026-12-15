@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:38:05.141Z",
+  "updatedAt": "2026-12-15T20:19:09.864Z",
   "username": "Alice699",
   "name": "Robbian Saputra Gumay",
   "location": "South Sumatera, Indonesia",
@@ -12,11 +12,19 @@
   },
   "languages": [
     "TypeScript",
+    "JavaScript",
     "Python",
-    "Shell",
-    "JavaScript"
+    "Shell"
   ],
   "recentRepositories": [
+    {
+      "name": "Finality-Gate",
+      "fullName": "Alice699/Finality-Gate",
+      "url": "https://github.com/Alice699/Finality-Gate",
+      "language": "JavaScript",
+      "description": "Wait for QMS transaction finality before fulfilling an order.",
+      "pushedAt": "2026-12-14T16:26:30Z"
+    },
     {
       "name": "BidSeal",
       "fullName": "Alice699/BidSeal",
@@ -32,14 +40,6 @@
       "language": null,
       "description": "",
       "pushedAt": "2026-10-16T14:52:21Z"
-    },
-    {
-      "name": "cambrian",
-      "fullName": "Alice699/cambrian",
-      "url": "https://github.com/Alice699/cambrian",
-      "language": "TypeScript",
-      "description": "",
-      "pushedAt": "2026-10-14T05:50:46Z"
     }
   ]
 }
